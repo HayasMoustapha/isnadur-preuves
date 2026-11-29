@@ -1,1 +1,1 @@
-[{"nom": "campagne complete", "commande": "campagne", "etapes": "", "part": ""}, {"nom": "lot e1b e2 preuves", "commande": "outils_test/preuves_lot_e1b_e2.sh", "etapes": "", "part": ""}, {"nom": "lot e1b e2 anciennes versions", "commande": "outils_test/preuves_lot_e1b_e2_anciennes.sh", "etapes": "", "part": ""}]
+[{"nom": "campagne complete", "commande": "campagne", "etapes": "", "part": ""}, {"nom": "lot e1c preuves", "commande": "outils_test/preuves_lot_e1c.sh", "etapes": "", "part": ""}]
