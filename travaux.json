@@ -1,1 +1,1 @@
-[{"nom": "e4 m20 (export et restauration a 10 000)", "commande": "outils_test/preuves_e4_m20.sh", "etapes": "", "part": ""}]
+[{"nom": "e4 h4 (restauration logique de l instance en 17, 10 000)", "commande": "outils_test/preuves_e4_h4.sh", "etapes": "", "part": ""}]
