@@ -1,1 +1,1 @@
-[{"exige": "^# test 95 : 40 sur 40$"}, {"exige": "^# versions fausses du service : 12 sur 12$"}, {"exige": "^# preuves du service d.envoi : REUSSIES"}]
+[{"exige": "^# total : 4693 reussis, 0 echec\\(s\\) ; attendu : 4693 "}, {"exige": "^# campagne : REUSSIE"}]
