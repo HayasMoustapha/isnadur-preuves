@@ -1,1 +1,1 @@
-[{"nom":"campagne complete","commande":"campagne","etapes":"","part":""}]
+[{"nom": "e1a preuves (test 96 et versions e1a)", "commande": "outils_test/preuves_e1a.sh", "etapes": "", "part": ""}, {"nom": "lot e1c preuves (tests 97 et 102, versions e1b, e1c, c0)", "commande": "outils_test/preuves_lot_e1c.sh", "etapes": "", "part": ""}, {"nom": "lot e4 versions taches et lots (105b)", "commande": "outils_test/preuves_lot_e4.sh", "etapes": "9", "part": "1/1"}, {"nom": "lot e4 versions course e3 (107)", "commande": "outils_test/preuves_lot_e4.sh", "etapes": "10", "part": "1/1"}]
