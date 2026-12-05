@@ -1,1 +1,1 @@
-[{"nom": "e4 m16 (63 contre la derniere)", "commande": "outils_test/preuves_e4_m16.sh", "etapes": "", "part": ""}]
+[{"nom": "e4 m20 (export et restauration a 10 000)", "commande": "outils_test/preuves_e4_m20.sh", "etapes": "", "part": ""}]

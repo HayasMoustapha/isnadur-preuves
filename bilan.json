@@ -1,1 +1,1 @@
-[{"exige": "^# m16 migrations appliquees apres la 63 : 13 sur 13$"}, {"exige": "^# m16 requetes valides : 12 sur 12"}, {"exige": "^# m16 requetes dans le seuil : 12 sur 12"}, {"exige": "^# preuves M16 : REUSSIES"}]
+[{"exige": "^# m20 centre a 10 000 eleves : 1 sur 1$"}, {"exige": "^# m20 export dans le seuil : 1 sur 1$"}, {"exige": "^# m20 restauration dans le seuil : 1 sur 1$"}, {"exige": "^# m20 manifeste egal : 1 sur 1$"}, {"exige": "^# preuves M20 : REUSSIES"}]
