@@ -1,1 +1,1 @@
-[{"nom": "application (verifier.sh)", "commande": "outils_test/preuves_application.sh", "etapes": "", "part": ""}]
+[{"nom": "application verifier", "commande": "outils_test/preuves_application.sh", "etapes": "", "part": ""}]
