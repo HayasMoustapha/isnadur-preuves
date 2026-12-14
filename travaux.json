@@ -1,1 +1,1 @@
-[{"nom": "application verifier", "commande": "outils_test/preuves_application.sh", "etapes": "", "part": ""}]
+[{"nom": "lighthouse mediane de 5", "commande": "outils_test/preuves_lighthouse.sh", "etapes": "", "part": ""}]
