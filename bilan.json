@@ -1,1 +1,1 @@
-[{"exige": "^# total : 5469 reussis, 0 echec\\(s\\) ; attendu : 5469 "}, {"exige": "^# campagne : REUSSIE"}, {"motif": "famille notice :", "attendu": 6}]
+[{"exige": "^# total : 5479 reussis, 0 echec\\(s\\) ; attendu : 5479 "}, {"exige": "^# campagne : REUSSIE"}, {"motif": "famille notice :", "attendu": 6}, {"motif": "famille purge :", "attendu": 3}]
