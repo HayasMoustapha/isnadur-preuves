@@ -1,1 +1,1 @@
-[{"motif": "lighthouse connexion :", "attendu": 1}, {"motif": "lighthouse appareil :", "attendu": 1}]
+[{"exige": "^# total : 5461 reussis, 0 echec\\(s\\) ; attendu : 5461 "}, {"exige": "^# campagne : REUSSIE"}, {"motif": "famille notice :", "attendu": 6}]
